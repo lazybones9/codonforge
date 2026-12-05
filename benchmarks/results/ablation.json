@@ -1,0 +1,73 @@
+{
+  "gene": "F8",
+  "cds_bp": 7056,
+  "aa": 2351,
+  "results": [
+    {
+      "beam_width": 1,
+      "cai": 0.974649,
+      "gc": 0.451247,
+      "gc_window_outside": 0,
+      "sites": 0,
+      "max_run": 6,
+      "violations": 0,
+      "protein_ok": true,
+      "runtime_ms": 3706.984
+    },
+    {
+      "beam_width": 4,
+      "cai": 0.974667,
+      "gc": 0.451389,
+      "gc_window_outside": 0,
+      "sites": 0,
+      "max_run": 6,
+      "violations": 0,
+      "protein_ok": true,
+      "runtime_ms": 4114.808
+    },
+    {
+      "beam_width": 16,
+      "cai": 0.974974,
+      "gc": 0.451531,
+      "gc_window_outside": 0,
+      "sites": 0,
+      "max_run": 6,
+      "violations": 0,
+      "protein_ok": true,
+      "runtime_ms": 4668.613
+    },
+    {
+      "beam_width": 64,
+      "cai": 0.975893,
+      "gc": 0.451389,
+      "gc_window_outside": 0,
+      "sites": 0,
+      "max_run": 6,
+      "violations": 0,
+      "protein_ok": true,
+      "runtime_ms": 6473.548
+    },
+    {
+      "beam_width": 128,
+      "cai": 0.977839,
+      "gc": 0.451105,
+      "gc_window_outside": 0,
+      "sites": 0,
+      "max_run": 6,
+      "violations": 0,
+      "protein_ok": true,
+      "runtime_ms": 8733.033
+    },
+    {
+      "beam_width": 256,
+      "cai": 0.977402,
+      "gc": 0.451389,
+      "gc_window_outside": 0,
+      "sites": 0,
+      "max_run": 6,
+      "violations": 0,
+      "protein_ok": true,
+      "runtime_ms": 17559.017
+    }
+  ]
+}

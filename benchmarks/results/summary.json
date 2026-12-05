@@ -1,0 +1,156 @@
+{
+  "dataset": {
+    "genes": 10,
+    "hosts": [
+      "ecoli",
+      "human",
+      "yeast"
+    ],
+    "constraints": {
+      "gc_target": {
+        "ecoli": 0.5,
+        "human": 0.55,
+        "yeast": 0.38
+      },
+      "gc_tolerance": 0.05,
+      "window": 60,
+      "window_tolerance": 0.2,
+      "max_homopolymer": 6,
+      "enzymes": 16,
+      "avoid_shine_dalgarno": {
+        "ecoli": true,
+        "human": false,
+        "yeast": false
+      },
+      "beam_width": 128
+    }
+  },
+  "hosts": {
+    "ecoli": {
+      "native": {
+        "mean_cai": 0.716832,
+        "mean_gc": 0.544606,
+        "mean_gc_window_outside": 53.5,
+        "total_sites": 58,
+        "total_violations": 103,
+        "genes_with_violations": 10,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 0.0
+      },
+      "greedy_max": {
+        "mean_cai": 1.0,
+        "mean_gc": 0.464968,
+        "mean_gc_window_outside": 26.5,
+        "total_sites": 55,
+        "total_violations": 83,
+        "genes_with_violations": 10,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 0.0
+      },
+      "beam1": {
+        "mean_cai": 0.977437,
+        "mean_gc": 0.475648,
+        "mean_gc_window_outside": 0.0,
+        "total_sites": 0,
+        "total_violations": 0,
+        "genes_with_violations": 0,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 4074.713
+      },
+      "beam128": {
+        "mean_cai": 0.978187,
+        "mean_gc": 0.475388,
+        "mean_gc_window_outside": 0.0,
+        "total_sites": 0,
+        "total_violations": 0,
+        "genes_with_violations": 0,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 16635.817
+      }
+    },
+    "human": {
+      "native": {
+        "mean_cai": 0.801428,
+        "mean_gc": 0.544606,
+        "mean_gc_window_outside": 85.6,
+        "total_sites": 58,
+        "total_violations": 75,
+        "genes_with_violations": 10,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 0.0
+      },
+      "greedy_max": {
+        "mean_cai": 1.0,
+        "mean_gc": 0.640579,
+        "mean_gc_window_outside": 25.7,
+        "total_sites": 77,
+        "total_violations": 106,
+        "genes_with_violations": 10,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 0.0
+      },
+      "beam1": {
+        "mean_cai": 0.96792,
+        "mean_gc": 0.595637,
+        "mean_gc_window_outside": 0.0,
+        "total_sites": 1,
+        "total_violations": 1,
+        "genes_with_violations": 1,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 1827.81
+      },
+      "beam128": {
+        "mean_cai": 0.963415,
+        "mean_gc": 0.59463,
+        "mean_gc_window_outside": 0.0,
+        "total_sites": 0,
+        "total_violations": 0,
+        "genes_with_violations": 0,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 14599.405
+      }
+    },
+    "yeast": {
+      "native": {
+        "mean_cai": 0.59733,
+        "mean_gc": 0.544606,
+        "mean_gc_window_outside": 288.3,
+        "total_sites": 58,
+        "total_violations": 78,
+        "genes_with_violations": 10,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 0.0
+      },
+      "greedy_max": {
+        "mean_cai": 1.0,
+        "mean_gc": 0.334955,
+        "mean_gc_window_outside": 4.7,
+        "total_sites": 51,
+        "total_violations": 80,
+        "genes_with_violations": 10,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 0.0
+      },
+      "beam1": {
+        "mean_cai": 0.982929,
+        "mean_gc": 0.348308,
+        "mean_gc_window_outside": 4.1,
+        "total_sites": 0,
+        "total_violations": 1,
+        "genes_with_violations": 1,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 3066.215
+      },
+      "beam128": {
+        "mean_cai": 0.981747,
+        "mean_gc": 0.348138,
+        "mean_gc_window_outside": 3.8,
+        "total_sites": 0,
+        "total_violations": 1,
+        "genes_with_violations": 1,
+        "all_proteins_ok": true,
+        "total_runtime_ms": 15575.897
+      }
+    }
+  }
+}
